@@ -1,0 +1,234 @@
+[
+  {
+    "page": 1,
+    "title": "Cold open",
+    "draw": "art_page01",
+    "alt": "A volunteer lies awake under a bed net at night while a giant mosquito's shadow looms over them.",
+    "panels": [
+      {"picture": "Three small maps zoom in from space: Africa on the globe, then Benin in West Africa, then a red pin on Cové, in the south of Benin.", "text": ["Africa.", "Benin.", "Cové."]},
+      {"picture": "Night. Mosquitoes swarm across a full moon above a row of small huts. Someone with a lantern stands in a lit doorway.", "text": ["Title: The Night Shield.", "2015. Cové, Benin."]},
+      {"picture": "Inside the hut, a person lies on a mat under a bed net woven from gold and blue threads. A lantern glows beside them.", "text": ["Tonight, someone has volunteered..."]},
+      {"picture": "Close on the volunteer's wide-open eyes, seen through the net. A bead of sweat."},
+      {"picture": "Two glowing red eyes and long clawed feet push in through a slot in the wall.", "text": ["Sound: eeee, eeeEEEE."]},
+      {"picture": "The mosquito's enormous shadow, with toothed jaws, spreads over the sleeper and the net.", "text": ["...to sleep with the enemy."]}
+    ]
+  },
+  {
+    "page": 2,
+    "title": "Cameroon, years earlier",
+    "draw": "art_page02",
+    "alt": "A child and her siblings lie sick with malaria. Years later, as a student, she smiles at a mosquito she has caught.",
+    "panels": [
+      {"picture": "Two small maps zoom in from space: Africa on the globe, then Cameroon in gold. Benin is labeled nearby.", "text": ["Africa.", "Cameroon."]},
+      {"picture": "Mosquitoes gather against the setting sun, above two houses.", "text": ["Years earlier."]},
+      {"picture": "A child sweats and shivers in bed, eyes shut. A mosquito's shadow crosses the wall.", "text": ["Dr. Ngufor: “I was condemned to suffer from malaria.”"]},
+      {"picture": "The same child in the same bed. A mosquito hovers.", "text": ["Dr. Ngufor: “My siblings and I would just keep having malaria...”"]},
+      {"picture": "Another child, in the same pose. The room is darker, and the mosquito is closer.", "text": ["“...and malaria...”"]},
+      {"picture": "A third child, in the same pose. The room is darker still, and the mosquito is almost at the bed.", "text": ["“...and malaria.”"]},
+      {"picture": "Sunrise over a lake. Corine Ngufor, now a student, smiles and holds up a clear tube against the sun. A teal mosquito is inside.", "text": ["She had planned on physics or math.", "Then she caught one."]}
+    ]
+  },
+  {
+    "page": 3,
+    "title": "One letter",
+    "draw": "art_page03",
+    "alt": "One mosquito in a swarm is born with a tiny mutation. Years later, it is the only one left standing.",
+    "panels": [
+      {"picture": "A swarm of teal mosquitoes over a marsh at dusk. A white ring marks one, in front of the moon, with a red part on its body.", "text": ["Perhaps the 1940s. One is born different."]},
+      {"picture": "A purple twist of DNA. Every rung is teal except one, which is red and held by a bolt.", "text": ["One letter wrong."]},
+      {"picture": "A closed gate inside a nerve, with two red bolts where there used to be gaps.", "text": ["One new part."]},
+      {"picture": "The mutant flies among the others. Nothing else about it has changed.", "text": ["It meant nothing."]},
+      {"picture": "Families sleep under glowing gold nets. Gold lightning leaps up, and teal mosquitoes fall like rain.", "text": ["The 2000s. Gold nets spread."]},
+      {"picture": "A floor covered with fallen mosquitoes. In a beam of light, one still stands. The mark 1014F glows on its side.", "text": ["Silence.", "Almost."]}
+    ]
+  },
+  {
+    "page": 4,
+    "title": "The Resistance",
+    "draw": "art_page04",
+    "alt": "Full page: a huge armored crimson mosquito, marked 1014F, stands on a gold bed net over a sleeping child.",
+    "panels": [
+      {"picture": "A giant mosquito fills the page, lit by an orange moon and surrounded by a swarm. It has crimson armor plates, horns, red eyes, toothed jaws and a long needle. The name of its mutation, 1014F, glows on its chest. It grips the top of a gold net. A child sleeps underneath.", "text": ["By 2015, in Cové, 9 in 10 survive.", "The Resistance: I wasn't stronger.", "The Resistance: I was just the one you couldn't kill."]}
+    ]
+  },
+  {
+    "page": 5,
+    "title": "The gate",
+    "draw": "art_page05",
+    "alt": "Two mosquitoes touch the same gold net. The poison jams one's nerve gates open, but bounces off the other's.",
+    "panels": [
+      {"picture": "A smooth teal mosquito with a lab barcode stands on a gold net. Gold flows up its legs.", "text": ["Kisumu: The Vulnerable."]},
+      {"picture": "An armored crimson mosquito stands on the same net. The same gold flows up its legs.", "text": ["Cové: The Resistance."]},
+      {"picture": "How a nerve gate works. Orange sparks crowd above two hinged arms. The arms swing open, sparks pour through, and the arms close again.", "text": ["Shut.", "Open.", "Shut."]},
+      {"picture": "Inside The Vulnerable, gold wedges slam into the gaps beside the hinges, like doorstops. The gate can't close, and sparks flood in.", "text": ["Sound: KLAK.", "Gold jams it open."]},
+      {"picture": "Inside The Resistance, a red bolt fills the gap. The gold wedge bounces off, and the gate stays shut.", "text": ["Sound: KLANG.", "One new part. No gap."]},
+      {"picture": "The teal mosquito tumbles, crackling with lightning.", "text": ["Her nerves burn out."]},
+      {"picture": "The crimson mosquito stares straight ahead, unharmed.", "text": ["She feels nothing."]}
+    ]
+  },
+  {
+    "page": 6,
+    "title": "The cutter",
+    "draw": "art_page06",
+    "alt": "Inside The Resistance, rows of purple jaws with burning saws chew the gold poison into gray crumbs.",
+    "panels": [
+      {"picture": "The crimson mosquito on the net. A white ring marks its belly, and lines lead into the next panel.", "text": ["Deep inside Cové..."]},
+      {"picture": "Rows of open purple jaws, each with a fire inside. Gold wedges drift down toward them.", "text": ["...something is hungry."]},
+      {"picture": "One giant pair of coiled purple jaws, lined with white teeth, around a burning saw blade. A gold wedge falls in.", "text": ["A second defense."]},
+      {"picture": "The gold wedge sits in the jaws.", "text": ["Gold goes in."]},
+      {"picture": "The jaws snap shut, and the wedge splits in two.", "text": ["Sound: KRUNCH."]},
+      {"picture": "The jaws open again. Gray crumbs float out.", "text": ["Crumbs come out."]},
+      {"picture": "In The Vulnerable, one pair of jaws is buried under more gold wedges than it can chew.", "text": ["Kisumu has a few."]},
+      {"picture": "In The Resistance, row after row of jaws burns above a heap of gray crumbs.", "text": ["Cové has rows and rows."]}
+    ]
+  },
+  {
+    "page": 7,
+    "title": "The blue thread",
+    "draw": "art_page07",
+    "alt": "One blue vial stands after countless gray ones topple. Its blue thread is woven into a gold net.",
+    "panels": [
+      {"picture": "A field of gray vials, stretching into the dark, has toppled like dominoes. The chain stops at one glowing blue vial.", "text": ["Millions of chemicals. Ruled out."]},
+      {"picture": "A blue drop falls toward termites in their tunnels in a plank of wood.", "text": ["Its old job: termites."]},
+      {"picture": "Dr. Corine Ngufor looks determined. A gloved hand holds the blue vial up to the light.", "text": ["Dr. Ngufor: “...the options out there were few...”"]},
+      {"picture": "A giant close-up of the net. Thick gold cords cross blue ones, and a new blue thread shoots in from the left. Dark blue orbs ride along on the blue, each sealed with a clamped cap.", "text": ["Gold jams the nerves.", "Blue cuts the power."]},
+      {"picture": "Someone sleeps under the finished net, gold and blue.", "text": ["The new net."]}
+    ]
+  },
+  {
+    "page": 8,
+    "title": "Failure montage",
+    "draw": "art_page08b",
+    "alt": "Test after test of the new net fails. Only 1 mosquito in 20 dies.",
+    "panels": [
+      {"picture": "A sunny lab. The clock says 10:00. Dr. Ngufor watches gray, still mosquitoes in a clear cone on the gold and blue net. A magnifier shows a blue orb on the thread, its cap still on.", "text": ["The new net. Three minutes."]},
+      {"picture": "11:00. The same cone, with a wetter, bluer net. A big red X.", "text": ["More blue."]},
+      {"picture": "12:00. The same cone, on finer threads. A red X.", "text": ["New threads."]},
+      {"picture": "1:00. The same cone, on a slanted weave. A red X.", "text": ["New weave."]},
+      {"picture": "2:00. Another net. A red X.", "text": ["Again."]},
+      {"picture": "2:45. Another net. A red X.", "text": ["Again."]},
+      {"picture": "3:30. Another net. A red X.", "text": ["Again."]},
+      {"picture": "Twenty mosquitoes in rows. Nineteen stand. One lies on its back, circled in red. Dr. Ngufor looks worried. The clock says 3:55.", "text": ["It kills only 1 in 20.", "5%."]}
+    ]
+  },
+  {
+    "page": 9,
+    "title": "The low point",
+    "draw": "art_page09b",
+    "alt": "Dr. Ngufor sits worn out in the lab as day turns to night, and the caged mosquitoes behind them wake up.",
+    "panels": [
+      {"picture": "4:00 in the afternoon. Dr. Ngufor sits in the lab beside a wall chart full of red X's. In a cage behind them, the mosquitoes are gray and still.", "text": ["Dr. Ngufor: “At some point, I thought we might have to give up.”"]},
+      {"picture": "6:15. The same view at sunset. Dr. Ngufor's eyes are closed.", "text": ["Dr. Ngufor: “...it was important to make sure we tried everything.”"]},
+      {"picture": "7:10. The same view in the dark. Two red eyes light up in the cage.", "text": ["Sound: eee."]},
+      {"picture": "9:00 at night. Seen from behind, Dr. Ngufor has turned to face the cage. It blazes with light, full of flying crimson mosquitoes.", "text": ["Sound: eeeEEEE."]}
+    ]
+  },
+  {
+    "page": 10,
+    "title": "Day and night",
+    "draw": "art_page08",
+    "alt": "Full page, split in two: the same mosquito dozes, gray, by day, and flies, blazing red, by night.",
+    "panels": [
+      {"picture": "Left, daytime. A gray mosquito dozes on a ledge under a sunny window. A magnifier shows the tiny engine inside it: dark and still.", "text": ["Z, z, z.", "Idle."]},
+      {"picture": "Right, night. The same mosquito, now crimson and glowing, bursts across the split in front of a huge moon. A magnifier shows its engine on fire with energy.", "text": ["Roaring."]},
+      {"picture": "Across the bottom of both halves.", "text": ["The net wasn't failing. The mosquito was resting."]}
+    ]
+  },
+  {
+    "page": 11,
+    "title": "The trap",
+    "draw": "art_page11",
+    "alt": "The mosquito's own jaws cut the safety cap off the blue orb, and the orb blazes to life.",
+    "panels": [
+      {"picture": "The bolted nerve gate is shut. A capped blue orb simply slips through the wall beside it.", "text": ["Blue doesn't need the gate."]},
+      {"picture": "The Resistance lands on the gold and blue net under a full moon.", "text": ["Night. She's awake."]},
+      {"picture": "The purple jaws open around the orb, which tips cap-first toward the burning saw.", "text": ["The jaws do what they always do."]},
+      {"picture": "The saw slices off the cap.", "text": ["Sound: SNIK."]},
+      {"picture": "The cap flies away. The orb is whole, and cracks of light run through it.", "text": ["No crumbs."]},
+      {"picture": "Close on the orb's open neck. White light bursts out.", "text": ["Only light."]},
+      {"picture": "The uncapped orb explodes with blue light and lightning, forcing the jaws wide apart.", "text": ["Sound: VMMMM.", "She didn't destroy the poison.", "She built it."]}
+    ]
+  },
+  {
+    "page": 12,
+    "title": "The dam",
+    "draw": "art_page12",
+    "alt": "Blue orbs carry water through a dam until its wheels stop. Both mosquitoes fall.",
+    "panels": [
+      {"picture": "The Resistance in flight. A ring marks its belly, and lines lead into the next panel.", "text": ["What keeps her in the air?"]},
+      {"picture": "A dam inside the mosquito's cells. High green water pushes through openings in a wall and spins three bright wheels, which throw off lightning.", "text": ["A dam. Water turns the wheels.", "Sound: VRRRM."]},
+      {"picture": "An open blue orb fills with water, like a bucket.", "text": ["Fill."]},
+      {"picture": "The full orb passes straight through the wall.", "text": ["Slip through."]},
+      {"picture": "It tips its water out on the low side, then heads back for more.", "text": ["Spill."]},
+      {"picture": "The water is now level on both sides. The wheels are gray and still.", "text": ["No pressure. No power.", "Sound: vmm... mm..."]},
+      {"picture": "The teal mosquito lies on its back on the net.", "text": ["The Vulnerable falls."]},
+      {"picture": "The armored crimson mosquito lies on its back beside it.", "text": ["And this time, so does The Resistance."]}
+    ]
+  },
+  {
+    "page": 13,
+    "title": "The morning count",
+    "draw": "art_page13",
+    "alt": "At dawn the team counts fallen mosquitoes: 24% killed by the old net, 72% by the new one.",
+    "panels": [
+      {"picture": "Sunrise behind eight small huts. Seventy-two little moons fill the sky, one for each night.", "text": ["72 nights in Benin."]},
+      {"picture": "Inside a hut, a volunteer sleeps safely under the gold and blue net. Dead mosquitoes cover the floor.", "text": ["Dawn."]},
+      {"picture": "A gloved hand picks up a crimson mosquito with tweezers.", "text": ["Count every one."]},
+      {"picture": "Two jars of the same size. The one with a gold lid is about a quarter full of dead mosquitoes. The one with a blue lid is almost three quarters full.", "text": ["Old net: about 1 in 4. 24%.", "New net: almost 3 in 4. 72%."]},
+      {"picture": "Dr. Ngufor in the sunrise, holding back a smile.", "text": ["Dr. Ngufor: “We wanted to contain our excitement at first.”"]}
+    ]
+  },
+  {
+    "page": 14,
+    "title": "The proof",
+    "draw": "art_page14",
+    "alt": "In village trials, 20 cases of malaria in children become 11 with the new net. Trucks deliver nets, and huts glow blue at night.",
+    "panels": [
+      {"picture": "A map of Africa with two countries in gold, each with a red pin: Benin in the west and Tanzania in the east.", "text": ["Next: whole villages.", "Benin: 46% fewer cases in children.", "Tanzania: 44% fewer cases in children."]},
+      {"picture": "Twenty children's faces on a gold background. All twenty are sick.", "text": ["For every 20 cases with the old net..."]},
+      {"picture": "Twenty children's faces on a blue background. Eleven are sick. Nine are awake and smiling.", "text": ["...only 11 with the new."]},
+      {"picture": "A huge green check mark on a printed page.", "text": ["2023. World Health Organization: “strong recommendation.”"]},
+      {"picture": "Trucks piled with gold and blue bundles of nets reach a village. People wave.", "text": ["Net by net."]},
+      {"picture": "Night. Rows of huts glow blue under the stars. Dr. Ngufor smiles at last.", "text": ["New nets. 17 countries. 2019 to 2022.", "13 million malaria cases prevented, by estimate."]}
+    ]
+  },
+  {
+    "page": 15,
+    "title": "The next typo",
+    "draw": "art_page15",
+    "alt": "A child sleeps safely, but some mosquitoes already survive blue. Dr. Ngufor and The Resistance come face to face.",
+    "panels": [
+      {"picture": "Night. A child sleeps under the gold and blue net. Mosquitoes gather outside the window, in front of the moon.", "text": ["Safe tonight."]},
+      {"picture": "A map of West and Central Africa. Blue pins mark Ghana, Cameroon and the Democratic Republic of the Congo.", "text": ["2021. In lab tests, some survive blue."]},
+      {"picture": "A purple twist of DNA, as on page 3. This time one rung glows blue, beside a large question mark.", "text": ["A new letter? No one knows yet."]},
+      {"picture": "A split picture. On the left, Dr. Ngufor in blue light, looking straight at us. On the right, across a jagged white crack, The Resistance in orange light, with red eyes level with hers.", "text": ["The Resistance: I have time.", "Dr. Ngufor: “You always have to think ahead of the mosquito.”", "The end. For now."]}
+    ]
+  },
+  {
+    "page": 16,
+    "title": "The real science",
+    "draw": "art_page16",
+    "alt": "What is solid, what is simplified and what is invented in this comic, with ten sources.",
+    "panels": [
+      {"picture": "Solid: facts straight from the research.", "text": ["1014F is a real mutation. In Cové, 89% of the gene copies had it, and the mosquitoes were about 200 times harder to kill with the old insecticide. [1]", "Over 72 nights in 8 huts, the old net killed about 24% of the mosquitoes. The new one killed about 72%. The volunteers gave consent and got medicine to prevent malaria. [1]", "Blue works better at night. The scientists' explanation: a mosquito rests by day. At night her body runs faster, and that helps arm the poison. [2]", "The mosquito's own enzymes arm blue. They belong to the same family that helps her resist gold. [3]", "With the new net, malaria cases in children were 44% lower in Tanzania and 46% lower in Benin than with the old net. [4, 5]", "A twist: in one lab study, mosquitoes with 1014F were more likely to die from blue, not less. [6]"]},
+      {"picture": "Simplified: true, but tidied up for the story.", "text": ["The real net has no separate threads. Gold and blue are mixed in one coating. Dr. Ngufor didn't invent blue. It once fought termites, and her lab tested it for nets. [1, 7, 8]", "There wasn't just one mutant. 1014F arose at least four separate times, and nobody knows the year. How it blocks gold is still debated. [9]", "Gold can get in blue's way. In a lab test, it slowed one of the enzymes that arm blue by 77%. In the huts, the net still worked. [1, 3]", "The answer took years and many scientists, not one night. And blue can be slow: in the huts, the team counted deaths for three days. [1, 2]"]},
+      {"picture": "Invented: made up for the comic.", "text": ["The mosquitoes' colors, armor and voices. In real life, you couldn't tell Kisumu from Cové by looking.", "Some scenes, such as the night the cage wakes up, and how the children look. Dr. Ngufor's words are real quotes. [7]"]},
+      {"picture": "An independent work."}
+    ],
+    "sources": [
+      {"name": "N'Guessan, Odjo, Ngufor and others, PLOS ONE, 2016", "url": "https://doi.org/10.1371/journal.pone.0165925"},
+      {"name": "Oxborough and others, Malaria Journal, 2015", "url": "https://doi.org/10.1186/s12936-015-0639-x"},
+      {"name": "Yunta and others, Scientific Reports, 2023", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10465574/"},
+      {"name": "Mosha and others, The Lancet, 2022", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8971961/"},
+      {"name": "Accrombessi and others, The Lancet, 2023", "url": "https://researchonline.lshtm.ac.uk/4668612"},
+      {"name": "Tchouakui and others, Scientific Reports, 2023", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9911381/"},
+      {"name": "Jennifer Gardy, Gates Foundation, 2024", "url": "https://www.gatesfoundation.org/stories/mosquitoes-malaria-research-chlorfenapyr"},
+      {"name": "Gates Foundation, on James Austin", "url": "https://www.gatesfoundation.org/stories/interceptor-g2-mosquito-net-james-austin"},
+      {"name": "Pinto and others, PLoS ONE, 2007", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2080755/"},
+      {"name": "The 13 million: Global Fund, 2024", "url": "https://www.theglobalfund.org/en/news/2024/2024-04-17-new-nets-prevent-13-million-malaria-cases-sub-saharan-africa/"},
+      {"name": "The year on page 1: Ngufor and others, Malaria Journal, 2017", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5559808/"},
+      {"name": "9 in 10 survive, page 4: Ngufor and others, Malaria Journal, 2015", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4652434/"},
+      {"name": "The recommendation on page 14: World Health Organization, 2023", "url": "https://www.who.int/news/item/14-03-2023-who-publishes-recommendations-on-two-new-types-of-insecticide-treated-nets"}
+    ]
+  }
+]

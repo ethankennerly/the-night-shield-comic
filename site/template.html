@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Night Shield</title>
+<meta name="description" content="A superhero comic, based on real research, about a mutant mosquito, a new bed net and the scientists who nearly gave up on it.">
+<meta name="theme-color" content="#f4efe4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2315225c'/%3E%3Ccircle cx='16' cy='16' r='9' fill='%23fbf6df'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site/reader.css">
+<script>document.documentElement.className = "js"</script>
+<script src="site/reader.js" defer></script>
+</head>
+<body>
+
+<header>
+<h1>The Night Shield</h1>
+<button id="enlarge" type="button" aria-pressed="false">Enlarge</button>
+</header>
+
+<main>
+{{pages}}
+</main>
+
+<nav class="bar" aria-label="Previous and next page">
+<button id="previous" type="button"><span aria-hidden="true">←</span> Previous</button>
+<p id="position"><strong></strong><span>1 of {{total}}</span></p>
+<button id="next" type="button">Next <span aria-hidden="true">→</span></button>
+</nav>
+<p id="announce" class="hidden" role="status"></p>
+
+<footer>
+<nav aria-label="All pages">
+<ul>
+{{links}}
+</ul>
+</nav>
+<h2>About this comic</h2>
+<p>This story dramatizes real research on mosquitoes and bed nets. Every line Dr. Corine Ngufor speaks is a real quote, sometimes shortened, from <a href="https://www.gatesfoundation.org/stories/mosquitoes-malaria-research-chlorfenapyr">an article by Jennifer Gardy</a>. The mosquitoes' costumes and voices are invented, and so are some scenes. To the eye, the two real mosquitoes look alike.</p>
+<p>The main studies: <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0165925">the net in the huts, 2016</a>, and <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4652434/">the resistant mosquitoes of Cové, 2015</a>.</p>
+<p>This is an independent work. You may share and adapt it, with credit, for noncommercial use: <a rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.</p>
+</footer>
+
+</body>
+</html>
